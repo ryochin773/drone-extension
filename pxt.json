@@ -1,0 +1,11 @@
+{
+  "name": "drone-extension",
+  "version": "0.0.1",
+  "description": "Drone control blocks",
+  "files": [
+    "main.ts"
+  ],
+  "dependencies": {
+    "core": "*"
+  }
+}
